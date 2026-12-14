@@ -44,6 +44,9 @@
 ## 三、延伸专题指南
 
 - **[Codex 点数（Credits）vs ChatGPT Plus vs Pro 5X/20X 深度选型与成本对比](./docs/codex-credits-vs-plus.md)**
+- **[OpenAI Codex CLI / IDE 扩展安装配置、账号登录与额度排查实战教程](./docs/codex-cli-setup-and-quota.md)**
+- **[ChatGPT 5X（$100 档）与 20X（$200 档）重度编程权益差异与选型评测](./docs/chatgpt-pro-5x-20x-benchmark.md)**
+- **[ChatGPT Plus 三种主流充值方式横评：美区苹果礼品卡 vs 虚拟信用卡 vs 免密支付宝直充](./docs/ios-vs-card-vs-direct-recharge.md)**
 - **[OpenAI / ChatGPT 支付被拒排查清单与账号安全避坑指南](./docs/payment-troubleshooting.md)**
 - **[ChatGPT 免密直充原理、隐私安全自查与 30 天续费维护 FAQ](./docs/session-security-faq.md)**
 
